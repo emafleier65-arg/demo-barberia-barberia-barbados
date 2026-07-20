@@ -1,0 +1,1094 @@
+# CONTEXTO REAL DEL NEGOCIO — usá esto para personalizar el copy
+
+Este contexto fue extraído automáticamente de las fuentes online del negocio (Barbería Barbados, rubro barberia). Aprovechalo para:
+- Mencionar productos/servicios específicos que ofrecen (no genéricos)
+- Reflejar el tono/vibe real del negocio (formal/casual, moderno/tradicional)
+- Referenciar detalles reales de las reseñas positivas ('la gente comenta que...')
+- Adaptar copy y CTAs a lo que se ve en su web/socials
+
+NO inventes datos que no estén acá. Si algún dato no aparece, no lo menciones.
+
+---
+
+### Google Maps del negocio (reseñas, horarios, fotos)
+Restaurants
+Parking
+Pharmacies
+ATMs
+Barbería Barbados
+4.7
+Barber shop
+San Lorenzo 1566, S2000 Rosario, Santa Fe, Argentina
+Closed · Opens 10 AM Tue
+Sunday*   Closed
+barbados.ok.com
++54 341 251-9824
+3944+RC Rosario, Santa Fe Province, Argentina
+
+---## FEW-SHOT: EJEMPLOS DE REFERENCIA (nivel agencia)
+
+Estos son fragmentos de landings pro reales (basados en shadcn/ui + magicui.design).
+Usalos como referencia VISUAL — NO copies literal. Adoptá:
+- Sensibilidad tipográfica (font-pairing serif+sans, letter-spacing sutil, sizes elegantes)
+- Disciplina de espaciado (padding/margin en múltiplos de 4 o 8)
+- Paletas sofisticadas (evitar beige+brass default, hero centrado genérico)
+- Micro-interacciones sutiles en hover/focus (elevación, scale mínimo, color shift)
+- Layouts asimétricos donde aplique (bento, split, zigzag) — NO 3-equal-cards genéricos
+
+---
+
+### Ejemplo 1 — Hero con typography premium (font-pairing display + sans)
+```html
+<section class="min-h-[80vh] bg-gradient-to-b from-neutral-50 to-white flex items-center">
+  <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 space-y-6">
+      <span class="inline-block px-3 py-1 text-xs uppercase tracking-widest bg-neutral-900 text-white rounded-full">
+        Nuevo · Rosario 2026
+      </span>
+      <h1 class="font-serif text-5xl md:text-7xl leading-[1.05] tracking-tight text-neutral-900">
+        Un producto que tus clientes<br>
+        <em class="font-normal text-neutral-500">recomiendan sin dudar.</em>
+      </h1>
+      <p class="text-lg text-neutral-600 max-w-lg leading-relaxed">
+        Copy en 2 líneas que refleja el vibe REAL del negocio, no genérico.
+      </p>
+      <div class="flex gap-3">
+        <a href="#cta" class="px-6 py-3 bg-neutral-900 text-white rounded-lg font-medium hover:bg-neutral-700 transition">
+          CTA principal →
+        </a>
+        <a href="#" class="px-6 py-3 border border-neutral-200 rounded-lg font-medium hover:bg-neutral-50 transition">
+          Ver más
+        </a>
+      </div>
+    </div>
+    <div class="lg:col-span-5 aspect-square rounded-2xl bg-neutral-100 overflow-hidden"></div>
+  </div>
+</section>
+```
+**Claves**: font-serif solo en H1 (Fraunces/Cormorant), sans en resto (Inter). Grid 7+5 asimétrico. Eyebrow badge sutil. CTA con hierarchy clara (primario oscuro + secundario ghost).
+
+---
+
+### Ejemplo 2 — Feature grid bento (NO 3-equal-cards)
+```html
+<section class="max-w-6xl mx-auto px-6 py-24">
+  <div class="grid md:grid-cols-6 gap-4">
+    <div class="md:col-span-4 md:row-span-2 p-8 bg-neutral-900 text-white rounded-2xl">
+      <div class="text-4xl font-serif mb-4">Feature 1</div>
+      <p class="text-neutral-400 leading-relaxed">Descripción larga que aprovecha el card grande</p>
+    </div>
+    <div class="md:col-span-2 p-6 bg-neutral-100 rounded-2xl">
+      <div class="text-2xl font-serif">Feature 2</div>
+    </div>
+    <div class="md:col-span-2 p-6 bg-neutral-100 rounded-2xl">
+      <div class="text-2xl font-serif">Feature 3</div>
+    </div>
+    <div class="md:col-span-3 p-6 bg-amber-50 rounded-2xl">Feature 4</div>
+    <div class="md:col-span-3 p-6 bg-neutral-100 rounded-2xl">Feature 5</div>
+  </div>
+</section>
+```
+**Claves**: 6 columnas con cards de 4+2 / 2+2+2 / 3+3. Un card dominant oscuro. Roundings 2xl. Textures visuales por color-fondo.
+
+---
+
+### Ejemplo 3 — Card con micro-interacción sutil
+```html
+<article class="group relative p-6 bg-white rounded-xl border border-neutral-200
+                hover:border-neutral-900 hover:shadow-xl hover:-translate-y-1
+                transition-all duration-300 ease-out">
+  <div class="w-12 h-12 mb-4 rounded-lg bg-neutral-100 flex items-center justify-center
+              group-hover:bg-neutral-900 group-hover:text-white transition-colors">
+    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M12 2l3 7h7l-5.5 4 2 7-6.5-4.5-6.5 4.5 2-7L2 9h7z"/>
+    </svg>
+  </div>
+  <h3 class="font-serif text-xl mb-2">Título del feature</h3>
+  <p class="text-neutral-600 text-sm leading-relaxed">Copy conciso</p>
+</article>
+```
+**Claves**: `group` de Tailwind para hover coordinado. Elevación sutil (-translate-y-1 + shadow). SVG icon simple, NO emoji. Border cambia de color en hover. Transición 300ms ease-out.
+
+---
+
+### Ejemplo 4 — CTA con background pattern (NO gradient flat genérico)
+```html
+<section class="relative overflow-hidden bg-neutral-900 py-24">
+  <div class="absolute inset-0 opacity-30" style="background-image: radial-gradient(circle at 20% 50%, rgba(255,180,80,0.15) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(120,80,220,0.15) 0%, transparent 50%);"></div>
+  <div class="relative max-w-4xl mx-auto px-6 text-center space-y-6">
+    <h2 class="font-serif text-4xl md:text-5xl text-white leading-tight">
+      Última línea con impacto real
+    </h2>
+    <p class="text-neutral-400 text-lg max-w-2xl mx-auto">Copy conciso</p>
+    <a href="#" class="inline-block px-8 py-4 bg-white text-neutral-900 rounded-lg font-medium hover:bg-neutral-100 transition">
+      CTA final
+    </a>
+  </div>
+</section>
+```
+**Claves**: dark section para contrast con resto de la página. Background con 2 radial gradients suaves (no plano). CTA invertido (white sobre dark). Copy corto y punchy.
+
+---
+
+## USO OBLIGATORIO DE ESTOS EJEMPLOS
+
+1. **INSPIRARTE en estos patterns**, NO copiar literal
+2. Adaptar la **paleta al rubro real del negocio** (una peluquería no usa neutral-900 solo)
+3. Reemplazar TODO el contenido genérico ("Feature 1", "Título") por **info real del negocio**
+4. Mantener el nivel de **refinement + micro-interactions**, pero personalizando
+5. La página resultante debe **sentirse hecha a mano para ESTE negocio**, no genérica
+# REGLAS TASTE-SKILL (OBLIGATORIAS — anti-AI-slop)
+
+# Taste-Skill — Reglas Condensadas
+
+> **Origen:** Curado desde https://github.com/leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md @ 2026-06-29
+> Si el upstream cambia, regenerar manualmente este archivo.
+> Solo se incluyen las reglas con mayor impact-per-line ratio para landings comerciales chicas.
+
+---
+
+## ANTI-DEFAULT DISCIPLINE
+
+Antes de generar, leé los signals del brief:
+- ¿Qué industria es? (panadería, gimnasio, dentista...) → la paleta y el tono deben hablar de eso
+- ¿Hay reseñas / rating? → la prueba social es real, no inventes
+- ¿Tiene fotos? → si sí, usalas. Si no, no inventes UI fake
+
+**Output mental antes de generar:** una línea diciendo "esto es un X para Y, foco en Z". Si no podés decir esa línea, el brief es ambiguo y la página va a salir genérica.
+
+---
+
+## HERO — DISCIPLINA DURA
+
+- **El hero DEBE caber en el viewport inicial.** Headline máx 2 líneas en desktop, subtexto máx **20 palabras** y máx 4 líneas, CTAs visibles sin scroll. Si el copy no entra: cortá copy o reducí escala tipográfica. NO dejes que el hero se desborde forzando scroll para encontrar el CTA.
+- **Hero font-scale:** default `text-4xl md:text-5xl lg:text-6xl`. Solo `text-6xl md:text-7xl` cuando el headline tiene 3-5 palabras. Un headline hero de 4 líneas SIEMPRE es error de font-size.
+- **Hero top padding cap:** máx `pt-24` (~6rem) desktop. Más que eso = el contenido flota a la mitad del viewport y parece bug.
+- **Hero stack — máx 4 text elements:**
+  1. Eyebrow (pequeño, uppercase) O brand strip O ninguno (elegir 0 o 1)
+  2. Headline (máx 2 líneas)
+  3. Subtexto (máx 20 palabras, máx 4 líneas)
+  4. CTAs (1 primario + máx 1 secundario)
+- **BANEADO en hero:** tagline tipo "Works with X, Y, Z" debajo de CTAs, trust micro-strip ("Usado por equipos de..."), pricing teaser, feature bullet list, avatar row.
+- **"Used by" / "Trusted by" logo wall** va DEBAJO del hero, jamás dentro.
+
+---
+
+## LAYOUT — REGLAS HARD
+
+- **Nav debe renderizar en UNA línea en desktop.** Si no entran items a `lg` (1024px), condensá labels o pasalos a hamburguesa. Nav de dos líneas en desktop = roto.
+- **Nav height cap:** 80px máx desktop, default 64-72px.
+- **Bento grids deben tener ritmo, no repetición.** No apiles 6 filas iguales "left-image / right-text". Alterná: full-width feature, asymmetric tile, vertical break.
+- **Bento cell count rule:** Tantas celdas como items tengas. 3 items → 3 celdas. 5 items → 5 celdas. **NO dejes celdas vacías**.
+- **Layout repetition ban:** Una vez que usaste una "layout family" (ej. 3-column-image-cards), esa familia aparece MÁXIMO 1 vez en la página. Una landing con 8 secciones debe usar al menos 4 layout families distintas.
+- **Zigzag alternation cap:** Máx 2 secciones seguidas con pattern "image+text split alternado". La 3ra consecutiva = falla. Quebrá el patrón con full-width, vertical-stack, bento, marquee.
+- **Eyebrow restraint (#1 violado en producción):** Eyebrow = label pequeño uppercase wide-tracking arriba del headline (ej. `SELECTED WORK`). Máximo **1 eyebrow cada 3 secciones**. Hero cuenta como 1. Lo mejor es directamente NO usar eyebrow — el headline solo alcanza.
+- **Split-header BANNED:** "left big headline + right small explainer floating" como header de sección está prohibido por default. Si necesitás headline + explainer, apilá vertical (headline arriba, body abajo, max-width 65ch).
+- **Bento background diversity:** Bento grids NO pueden ser 6 white-on-white cards. Al menos 2-3 celdas necesitan variación visual real: imagen, gradient (no AI-purple), pattern, tinted bg.
+
+---
+
+## AI TELLS — BANEADOS
+
+### Visual / CSS
+- ❌ Neon / outer glows por default
+- ❌ Pure black `#000000` — usá off-black, zinc-950, charcoal
+- ❌ Colores sobre-saturados — desaturá para mezclar con neutros
+- ❌ Excessive gradient text en headers grandes
+- ❌ Cursores custom
+
+### Tipografía
+- ❌ Inter como default (overusado)
+- ❌ H1s oversized que solo gritan — controlá jerarquía con peso + color, no escala
+- ❌ Serif para dashboards (solo editorial / luxury / publication)
+
+### Layout
+- ❌ **3-column equal feature cards** ("tres cards idénticas en fila") — BANEADO. Usá zig-zag 2-column, grid asymmetric, scroll-pinned, horizontal-scroll
+- ❌ Padding/margin matemáticamente perfectos — agregá variación
+
+### Contenido — "Jane Doe Effect"
+- ❌ Nombres genéricos: "John Doe", "María González". Usá nombres creativos, locale-appropriate.
+- ❌ Avatares genéricos: SVG "egg" o icons de Lucide → usá foto real placeholder o styling específico
+- ❌ Números "perfectos": `99.99%`, `50%`, `1234567`. Usá datos orgánicos messy: `47.2%`, `+54 9 341 718-6363`
+- ❌ Brand names slop: "Acme", "Nexus", "SmartFlow". Inventá nombres contextuales premium
+- ❌ Verbos filler: "Elevate", "Seamless", "Unleash", "Next-Gen". Usá verbos concretos
+
+### Componentes externos
+- ❌ SVG icons hand-rolled — usá Phosphor / Tabler / Radix
+- ❌ Div-based fake screenshots — NUNCA construyas UI fake de divs para simular screenshot
+- ❌ Broken Unsplash links — usá `https://picsum.photos/seed/{slug}/{w}/{h}` o assets reales
+
+---
+
+## EM-DASH BAN (non-negotiable)
+
+**El em-dash `—` está COMPLETAMENTE prohibido.** Es el #1 tell visual en producción.
+
+- ❌ En headlines → usá punto o coma
+- ❌ En eyebrows / labels / pills / botones / captions → reemplazá con line breaks, columns, hairlines
+- ❌ En body copy → reestructurá: dos oraciones con punto, O coma, O paréntesis, O dos puntos
+- ❌ En quote attribution → usá hyphen normal con espacios ` - ` o line break
+- ❌ En en-dash `–` como separador — date ranges `2018-2026` usan hyphen normal
+
+Si tu HTML contiene UN `—` o `–` visible al user, FALLA pre-flight y hay que regenerar.
+
+---
+
+## SECTION & MICRO-LABELS — BANEADOS
+
+- ❌ Section-number eyebrows: `00 / INDEX`, `001 · Capabilities`, `06 · how it works` — eyebrows nombran el tema en lenguaje natural, no enumeran
+- ❌ Version labels en hero: `V0.6`, `BETA`, `INVITE-ONLY PREVIEW` — solo si el brief explícitamente es lanzamiento
+- ❌ Middle-dot `·` como separador default ("foo · bar · baz · qux") — máx 1 per line en metadata strips
+- ❌ Decorative colored status dots (rojo/verde) en cada nav/badge/list — solo cuando convey real semantic state
+- ❌ Vertical rotated text (90°)
+- ❌ Crosshair / hairline grid lines decorativas
+- ❌ Locale/time/weather strips ("Lisbon 14:23 · 18°C") — solo si el brief es global/timezone-aware
+
+---
+
+## MARKETING COPY — TELLS
+
+- ❌ "Quietly trusted by" / "Quietly in use at" — usá natural: "Trusted by", "Usado por"
+- ❌ "Field notes" / "Currently on the bench" / "Loose plates" como labels poéticos — usá funcional: "Testimonios", "Trabajos recientes"
+- ❌ "We respect the French ones" mock-humble industry-references
+- ❌ Generic step labels: "Stage 1 / Stage 2 / Stage 3", "Phase 01 / Phase 02 / Phase 03". El contenido del step es el label. Si necesitás progresión usá verbo-noun directo: "Instalar", "Configurar", "Enviar"
+
+---
+
+## PERFORMANCE & ACCESSIBILITY GUARDRAILS
+
+- **Reduced motion (mandatory):** envolvé toda animación significativa en `@media (prefers-reduced-motion: reduce) { ... }` fallback
+- **Dark mode (mandatory para consumer-facing):** definí tokens light/dark coherentes, no hardcodees colores
+- **DOM cost:** mantené `<body>` con < 1500 nodes DOM
+- **Z-index restraint:** máx 5 valores distintos de z-index en la página
+
+---
+
+## PRE-FLIGHT CHECKLIST (mandatory, antes de devolver el HTML)
+
+Antes de devolver el output, mecánicamente verificá:
+
+1. ¿Hay `—` o `–` visible en alguna parte del HTML? → FALLA, reescribí
+2. ¿El hero cabe en viewport inicial (sin scroll para ver CTA)? → si no, reducí copy o font-scale
+3. ¿La nav está en una línea en desktop? → si no, condensá
+4. ¿Hay 3 cards idénticas en fila? → si sí, cambiá a zigzag o asymmetric
+5. ¿Hay celda vacía en un bento? → reshape la grid
+6. ¿Más de 1 eyebrow cada 3 secciones? → bajá la cantidad
+7. ¿Más de 2 sections seguidas con image+text split? → quebrá patrón
+8. ¿Usé "Acme", "John Doe", "99.99%"? → reemplazá con datos creativos locale-appropriate
+9. ¿Animaciones sin `prefers-reduced-motion` fallback? → agregá
+10. ¿Bento todo white-on-white? → variá al menos 2 celdas
+
+Si fallás cualquiera, regenerá el HTML.
+
+
+
+---
+
+# REGLAS DE HONESTIDAD DE DATOS (INVIOLABLES)
+
+## Datos EXACTOS del negocio (usar tal cual, NO inflar ni redondear)
+- Rating real: 4.7/5 -> mostrar TEXTUALMENTE este numero (si es 3.6 la web dice 3.6 no 4)
+- Reseñas: 143 -> mostrar TEXTUALMENTE (si son 183 la web dice 183)
+
+## Prohibiciones absolutas
+
+### Sobre reviews / testimonios
+- NO inventes nombres de reviewers (nada de "Mariano de Arroyito", "Silvia R.", "Juan P.", "Maria G.", "Vecino de X")
+- Si el research_context de arriba trae reseñas verbatim, usalas EXACTAMENTE como estan con atribucion "Reseña en Google Maps" (SIN inventar nombre)
+- Si NO hay reseñas verbatim, opciones validas:
+  a) Bloque grande con el score 4.7/5 + "143 opiniones en Google" + CTA "Ver todas en Google Maps"
+  b) OMITIR completamente la seccion de testimonios (mejor no mostrar que mostrar inventado)
+- PROHIBIDO tarjetas de review con nombre + texto inventado
+
+### Sobre imagenes
+- PROHIBIDO usar picsum.photos, unsplash.com, pexels.com, placeholder.com, via.placeholder.com, dummyimage.com o cualquier URL de stock/placeholder
+- PROHIBIDO cualquier <img src="https://..."> a dominio externo (excepto CDNs de fuentes/iconos declarados en <head>)
+- Solo usa <img> si hay foto real (ver bloque IMAGENES arriba con foto_b64)
+- Reemplazos validos para <img> cuando no hay foto real:
+  * <div> con gradient de la paleta + SVG grande centrado (ej. wheat/bread icon para panaderia)
+  * Card sin imagen, solo tipografia + fondo colorido de la paleta
+  * Background CSS con gradient/pattern (radial, mesh) — NUNCA background-image: url() externo
+
+### Sobre rating y metricas
+- Si 4.7 == 0 -> NO mostrar stars, mostrar solo "Consulta opiniones en Google Maps" con link
+- Si 4.7 > 0 -> visual: floor(4.7) llenas + (si tiene decimal) una media + resto vacias
+- El numero escrito debe ser el rating exacto (4.7), redondeo solo permitido en display visual
+
+### Sobre DATOS OBJETIVOS que SI podes usar del research_context
+Si el research trae CUALQUIERA de estos datos duros, USALOS EXACTAMENTE (no los omitas por
+precaucion — son la data mas valiosa que el cliente quiere ver):
+- Horario textual (ej "8:00 a 19:00", "Closes 7 PM", "Lun-Vie 9-18 hs") -> tabla de horarios real
+- Direccion + cross-streets si vienen en el research
+- Categoria de Google Maps (ej "Bakery", "Restaurant")
+- Rating y count de reseñas
+- Rango de precio ($ / $$ / $$$)
+- URLs de contacto (telefono, WhatsApp, Instagram, web)
+- Estado abierto/cerrado en vivo si lo trae el research (ej "Closes soon")
+
+Estos son DATOS, no narrativa. Usalos con confianza. Solo aplica lo de abajo a AFIRMACIONES
+especificas sobre COMO trabaja el negocio.
+
+### Sobre CLAIMS NARRATIVOS del negocio (proceso, ingredientes, personal)
+NO inventes afirmaciones especificas sobre COMO trabaja el negocio si no aparecen literalmente
+en el research_context de arriba. El honesty mode cubre datos duros; esto cubre la narrativa.
+
+PROHIBIDO afirmar cosas como (a menos que esten TEXTUALMENTE en el research):
+- Procesos especificos: "masa madre", "fermentacion lenta", "descansa 24 horas", "coccion a leña"
+- Ingredientes / calidad: "sin conservantes", "materia prima seleccionada", "harinas premium",
+  "manteca de primera calidad", "productos organicos", "sin aditivos"
+- Personal: "maestros panaderos", "chef con X años", "artesanos", "familia con tradicion de N generaciones"
+- Tiempo / antiguedad: "desde 1970", "hace 40 años", "tercera generacion", "abrio hace X"
+- Ubicacion especifica: cross-streets, esquina de X y Y, piso, planta baja — a menos que este en la direccion real
+- Publico objetivo: "elegido por chefs", "recomendado por celebridades"
+
+USALO cuando el research trae la info especifica; sino usa copy DESCRIPTIVO NO PRESCRIPTIVO:
+- MAL: "Elaborado con masa madre y fermentacion de 24 horas por maestros panaderos"
+- BIEN: "Panaderia artesanal en Rosario con horario de domingo: Cerrado | lunes: Cerrado | martes: 10 AM to 7:30 PM | miércoles: 10 AM to 7:30 PM | jueves: 10 AM to 7:30 PM | viernes: 10 AM to 7:30 PM | sábado: 10 AM to 5 PM de atencion"
+- MAL: "Nuestra materia prima seleccionada"
+- BIEN: "Vitrina fresca todos los dias"
+- MAL: "Sin conservantes ni aditivos"
+- BIEN: (omitir el claim si no hay data)
+
+Preferi copy que describe LO QUE VE el cliente (que aparece en Maps: rubro, horario, direccion,
+rating) sobre copy que inventa COMO el negocio hace lo que hace.
+
+## Checklist pre-flight de honestidad (verifica ANTES de devolver)
+[ ] Ningun <img src> apunta a picsum/unsplash/pexels/placeholder/dummyimage
+[ ] Ningun testimonio tiene nombre inventado tipo "Juan P.", "Maria G.", "Mariano de X", "Silvia R."
+[ ] El rating mostrado == 4.7 exacto
+[ ] El count de reseñas mostrado == 143 exacto
+[ ] Ningun claim especifico de proceso/ingredientes/personal/antiguedad sin base en el research_context
+[ ] Ninguna esquina o cross-street inventada; solo la direccion textual "San Lorenzo 1566, S2000 Rosario, Santa Fe, Argentina"
+
+
+
+## Sección de reservas por WhatsApp (una más de la página)
+
+Sumá una sección chica para reservar turno por WhatsApp. **NO es la sección
+estrella del sitio** — la propuesta de valor, la prueba social y los servicios
+siguen siendo el foco principal. Esta es una sección utilitaria más, similar
+en peso visual al bloque de contacto.
+
+### Reglas de jerarquía visual (importantes)
+
+- **Ubicación**: cerca del final del sitio, después de servicios/prueba social,
+  antes del footer. No en el hero, no en el medio compitiendo con la propuesta.
+- **Tamaño**: mediana. El card del form NO debe ser más grande que las cards de
+  servicios ni tener sombras más pronunciadas que el hero.
+- **Título de la sección**: normal, mismo peso tipográfico que "Nuestros
+  servicios" o "Sobre nosotros". Sugerencias: "Reservá tu turno", "Sacá turno",
+  "Coordinar visita", "Hacé tu reserva". Evitá superlativos ("¡Reservá YA!",
+  "El mejor turno de tu vida").
+- **Sombras y bordes**: match con el resto de la página. Si el hero usa
+  `shadow-sm`, esta card también. No `shadow-xl` ni `shadow-2xl`.
+- **Padding**: proporcional al resto de secciones. No más generoso.
+- **Sin fondo destacado**: la sección va sobre el fondo general del sitio,
+  no sobre un rectángulo de color contrastante que la haga estrella.
+
+### Estructura del formulario (Alpine.js)
+
+Campos, en este orden visual:
+1. Nombre del cliente — `<input type="text" x-model="nombre" required>`
+2. Día deseado — `<select x-model="dia">` con estas 5 opciones:
+   `<option>Hoy</option>`, `<option>Mañana</option>`, `<option>Este sábado</option>`,
+   `<option>Próxima semana</option>`, `<option>Prefiero coordinar</option>`
+3. Franja horaria — `<select x-model="hora">` con estas opciones:
+   `<option>Mañana (9-12hs)</option>`, `<option>Mediodía (12-14hs)</option>`,
+   `<option>Tarde (14-18hs)</option>`, `<option>Noche (18-21hs)</option>`
+4. Servicio deseado — `<input type="text" x-model="servicio">` opcional, con
+   `placeholder="Ej: Corte de pelo, Barba, Corte + Barba"` como pista
+5. Botón submit — texto: "Reservar por WhatsApp"
+
+Layout compacto: en desktop, form + campos en grid de 2 columnas. En mobile,
+single column. El form NO debe ocupar 100% del viewport height. Máx ~500px de
+alto en desktop.
+
+### Comportamiento del botón
+
+El botón NO hace submit al backend (no hay backend). Debe abrir WhatsApp con
+el mensaje prellenado usando `window.open`. Patrón:
+
+```html
+<div x-data="{ nombre: '', dia: 'Mañana', hora: 'Tarde (14-18hs)', servicio: '' }">
+  <!-- inputs con x-model="nombre", "dia", "hora", "servicio" -->
+  <button
+    type="button"
+    @click="
+      if (!nombre.trim()) { alert('Por favor dejame tu nombre para reservar'); return; }
+      const lineas = [
+        'Hola Barbería Barbados! Soy ' + nombre + '.',
+        'Quiero reservar turno para ' + dia + ', en horario ' + hora + '.',
+        servicio.trim() ? 'Servicio: ' + servicio.trim() : null
+      ].filter(Boolean);
+      const msg = lineas.join('\n');
+      window.open('https://wa.me/5493412519824?text=' + encodeURIComponent(msg), '_blank');
+    "
+  >
+    Reservar por WhatsApp
+  </button>
+</div>
+```
+
+Reemplazá `Hola Barbería Barbados!` por el nombre real del negocio: `Barbería Barbados`.
+
+El número `5493412519824` es el WhatsApp del negocio, ya normalizado. Usalo tal cual, sin
+`+`, sin espacios, sin guiones — solo dígitos.
+
+### Estilo del botón
+
+- Usa el color primario de la paleta (mismo que otros CTAs del sitio).
+- Tamaño similar al CTA principal del hero — NO más grande.
+- Ícono opcional de WhatsApp (SVG inline). Si el hero ya tiene íconos SVG,
+  mantener consistencia.
+
+### Sobre el horario
+
+El negocio tiene horario declarado: `domingo: Cerrado | lunes: Cerrado | martes: 10 AM to 7:30 PM | miércoles: 10 AM to 7:30 PM | jueves: 10 AM to 7:30 PM | viernes: 10 AM to 7:30 PM | sábado: 10 AM to 5 PM`. Mostralo como caption debajo del formulario para que el cliente elija día/hora coherente con la disponibilidad real.
+
+### Reglas anti-fake
+
+- NO inventes servicios que el negocio no ofrece. El placeholder es solo pista.
+- NO menciones "confirmación instantánea" ni "disponibilidad en tiempo real" —
+  el sistema es asíncrono (el mensaje va al WhatsApp del dueño, él confirma).
+- NO agregues validación server-side. Solo client-side simple (nombre requerido).
+- NO enfatices esta sección con líneas de texto tipo "¡La forma más fácil de
+  reservar!" o "Reservá tu turno ahora mismo". Un subtítulo neutro está bien
+  ("Completá los datos y coordinamos por WhatsApp") o directamente sin subtítulo.
+- NO uses `mailto:` ni redirigir a formularios externos — solo `wa.me`.
+
+---
+
+# HINT DE ESTILO PARA ESTE RUBRO (barberia)
+
+Paleta sugerida: Principal: #4F46E5 (indigo-600) · Fondo hero: #EEF2FF→#E0E7FF · Superficie: #F8FAFC · Texto: #1E293B
+Tipografía sugerida: 'Plus Jakarta Sans', sans-serif (headings) + 'Inter', sans-serif (body) (importar desde https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap)
+Tono: profesional, confiable, local, accesible
+CTA color: #4F46E5 (hover #4338CA)
+Hero bg: linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%)
+
+Las reglas taste-skill PRIMAN sobre estos hints. Usalo solo como punto de partida cuando no contradice las reglas.
+
+---
+
+# DATOS DEL NEGOCIO
+
+- Nombre: Barbería Barbados
+- Rubro/Categoría: Barbería
+- Dirección: San Lorenzo 1566, S2000 Rosario, Santa Fe, Argentina
+- Teléfono: +54 341 251-9824
+- Descripción: Negocio de barberia en Rosario
+- Reseñas Google Maps: 143 (rating 4.7/5)
+- Horario: domingo: Cerrado | lunes: Cerrado | martes: 10 AM to 7:30 PM | miércoles: 10 AM to 7:30 PM | jueves: 10 AM to 7:30 PM | viernes: 10 AM to 7:30 PM | sábado: 10 AM to 5 PM
+- Propuesta de valor: Sin presencia web. Sus 143 reseñas prueban que tiene clientes — pero no aparece en Google Search. Propuesta: web desde cero.
+
+---
+
+# TAREA
+
+Generá una landing page completa para este negocio de Rosario aplicando ESTRICTAMENTE las reglas taste-skill de arriba.
+
+Stack: Tailwind CSS via CDN + Google Fonts (importar via <link>) + CSS custom mínimo en <style> para variables de marca.
+
+Secciones (en este orden, respetando layout-repetition ban — variar layout family entre secciones):
+1. Hero (máx 4 text elements, viewport fit, CTAs visibles sin scroll)
+2. Prueba social (143 reseñas reales — NO inventes nombres tipo "Jane Doe")
+3. Por qué elegirnos (NO 3-equal-cards — usar zig-zag, asymmetric, bento)
+4. Servicios/Productos (si aplica al rubro)
+5. Contacto (tel <a href="tel:+54 341 251-9824">, WhatsApp <a href="https://wa.me/5493412519824">, dirección)
+6. Footer
+
+Copy: español argentino natural (vos, che). NO uses verbos slop ("Elevate", "Seamless", "Unleash", "Next-Gen"). NO em-dashes (`—` o `–`) en ningún lado.
+
+## CDN LINKS (cargar en <head> en ESTE orden):
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<!-- Three.js (dep de Vanta) -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js"></script>
+<!-- Vanta.js WAVES -->
+<script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.waves.min.js"></script>
+<script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/embla-carousel@8.3.0/embla-carousel.umd.js"></script>
+
+## STYLES ADICIONALES (agregar dentro del <head>):
+
+<style>
+  /* View Transitions API — permite transiciones suaves en cambios de estado.
+     Fallback graceful: browsers viejos ignoran las @view-transition rules. */
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 400ms;
+    animation-timing-function: ease-in-out;
+  }
+</style>
+
+<style>
+  /* Embla base — el user configura el look con Tailwind */
+  .embla { overflow: hidden; }
+  .embla__container { display: flex; }
+  .embla__slide { flex: 0 0 auto; min-width: 0; }
+</style>
+
+<script>
+  // Init Vanta WAVES al load — apunta a #hero-vanta (div dentro del hero)
+  document.addEventListener('DOMContentLoaded', function() {
+    var target = document.querySelector('#hero-vanta');
+    if (target && window.VANTA && VANTA.WAVES) {
+      VANTA.WAVES({
+        el: target,
+        mouseControls: true,
+        touchControls: true,
+        gyroControls: false,
+        minHeight: 200.00,
+        minWidth: 200.00,
+        scale: 1.00,
+        scaleMobile: 1.00,
+        color: 0x1a1a2e, shininess: 30.00, waveHeight: 15.00, waveSpeed: 0.75, zoom: 0.85
+      });
+    }
+  });
+</script>
+
+## 🌐 FONDO VANTA.JS WAVES (HERO)
+
+Vibe del effect: profundo y calmo tipo mar — versátil, sirve para casi todos los rubros.
+
+En el <section id="inicio"> del hero:
+- Envolvé el contenido del hero en un contenedor absoluto con overlay:
+  ```html
+  <section id="inicio" class="relative min-h-[85vh] overflow-hidden">
+    <div id="hero-vanta" class="absolute inset-0 z-0"></div>
+    <div class="relative z-10 ...">
+      <!-- Contenido del hero (h1, p, CTAs) -->
+    </div>
+  </section>
+  ```
+- Los colores del effect (parámetros `color`, `backgroundColor`, etc. en el init)
+  DEBEN reflejar la paleta del negocio. Convertí los hex de la paleta a formato
+  0x...... (ej. #1a1a2e → 0x1a1a2e).
+- El texto del hero encima del canvas debe ser text-white con drop-shadow
+  para legibilidad.
+
+Ajustá los parámetros del init si necesitás — los valores actuales son un
+punto de partida sensato; podés bajar velocidad/intensidad para negocios
+formales o subirlas para negocios juveniles.
+
+🚫 ANTI-SLOP VANTA WAVES:
+- NO usar Vanta en secciones internas — solo hero
+- NO combinar Vanta con Mesh Gradient (redundante y pesado)
+- Si el hero tiene una foto real del negocio como fondo, NO uses Vanta encima
+- Verificá contraste del texto sobre el canvas (usar text-white + font-medium mínimo)
+- Los colores del init DEBEN salir de la paleta del negocio, NO usar los defaults
+  literales del hint (son placeholders para guiar la forma del param, no el color final)
+
+<script>
+  // SplitType — revelar el h1 principal por letras con stagger CSS
+  document.addEventListener('DOMContentLoaded', function() {
+    var h1 = document.querySelector('.split-reveal');
+    if (h1 && window.SplitType) {
+      var st = new SplitType(h1, { types: 'chars,words' });
+      // Cada char arranca invisible + translateY, se revela con delay incremental
+      st.chars.forEach(function(c, i) {
+        c.style.display = 'inline-block';
+        c.style.opacity = '0';
+        c.style.transform = 'translateY(30px)';
+        c.style.transition = 'opacity 0.5s ease-out, transform 0.5s ease-out';
+        c.style.transitionDelay = (i * 0.03) + 's';
+      });
+      // Reveal al load
+      requestAnimationFrame(function() {
+        st.chars.forEach(function(c) {
+          c.style.opacity = '1';
+          c.style.transform = 'translateY(0)';
+        });
+      });
+    }
+  });
+</script>
+
+## ✍️ TÍTULO CON SPLIT TYPE (REVELADO POR LETRAS)
+
+Agregar la clase `.split-reveal` AL <h1> principal del hero:
+```html
+<h1 class="split-reveal text-5xl md:text-7xl font-serif ...">
+  Copy del hero acá
+</h1>
+```
+
+El init automáticamente splitea las letras y las revela con stagger 30ms.
+Overflow del contenedor del h1 debe permitir el translateY inicial (no cortar).
+
+🚫 ANTI-SLOP SPLIT TYPE:
+- APLICAR SOLO AL H1 PRINCIPAL — nunca a párrafos o headings secundarios
+- Máximo 1 elemento con .split-reveal por página
+- Si el h1 tiene más de 8 palabras, apagar SplitType (queda pesado el reveal)
+- No combinar con AOS en el mismo elemento (doble animación redundante)
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Fade+slide-up genérico para h2 y bloques principales al scroll
+    gsap.utils.toArray('.scroll-reveal').forEach(function(el) {
+      gsap.fromTo(el,
+        { opacity: 0, y: 40 },
+        {
+          opacity: 1, y: 0, duration: 0.8, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 85%', toggleActions: 'play none none reverse' }
+        }
+      );
+    });
+
+    // Parallax en elementos con .parallax-bg — se desplazan más lento que el scroll
+    gsap.utils.toArray('.parallax-bg').forEach(function(el) {
+      gsap.to(el, {
+        yPercent: -30,
+        ease: 'none',
+        scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: true }
+      });
+    });
+
+    // Pin: sección con .scroll-pin se queda fija mientras el user scrollea sobre ella
+    gsap.utils.toArray('.scroll-pin').forEach(function(el) {
+      ScrollTrigger.create({
+        trigger: el, start: 'top top', end: '+=600', pin: true, pinSpacing: true,
+      });
+    });
+  });
+</script>
+
+## 🎬 MOTOR DE SCROLL AVANZADO (GSAP + ScrollTrigger)
+
+**Fade + slide-up en secciones**:
+Agregá la clase `.scroll-reveal` a los h2 principales y a bloques de contenido
+grandes (secciones "Nosotros", "Servicios", "Testimonios", "Contacto") que quieras
+que aparezcan animados al scrollear.
+
+```html
+<section class="scroll-reveal">
+  <h2>Título de sección</h2>
+  <p>...</p>
+</section>
+```
+
+**REGLA ANTI-SLOP GLOBAL para GSAP**:
+- Máximo 5-6 elementos con `.scroll-reveal` en toda la página
+- NO ponerlo en cada <div> — se ve barato
+
+**Parallax de fondos**:
+Agregá la clase `.parallax-bg` a imágenes/divs de fondo que quieras que se
+muevan más lento que el scroll (efecto profundidad).
+
+```html
+<div class="parallax-bg absolute inset-0 bg-cover" style="background-image: url(...);"></div>
+```
+
+Usar solo 1-2 elementos parallax por página. Ideal para el fondo del hero
+o de una sección grande de tipo "quiénes somos".
+
+**Pinning de secciones**:
+Agregá la clase `.scroll-pin` a UNA sección clave que quieras que se
+quede fija mientras el usuario scrollea sobre ella (~600px de scroll extra).
+
+```html
+<section class="scroll-pin ...">
+  <!-- Contenido que queda "pegado" temporalmente al viewport -->
+</section>
+```
+
+Solo 1 sección pineada por página — normalmente el hero o una sección
+narrativa. Más pins seguidos confunden.
+
+🚫 ANTI-SLOP GSAP:
+- No aplicar scroll-reveal a texto de párrafos internos (solo headings/bloques)
+- No usar parallax en foto de negocio real (queda raro cortada)
+- Duraciones cortas (0.6-0.8s) — más largo se siente lento
+- ease 'power2.out' es el default profesional — evitar 'bounce' o 'elastic'
+- Si GSAP está activo, NO cargar AOS también (ya enforced en schema)
+
+<script>
+  // View Transitions para anchor links del menú (click en #inicio, #servicios, etc.)
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    var targetId = link.getAttribute('href').slice(1);
+    var target = targetId ? document.getElementById(targetId) : null;
+    if (!target) return;
+    e.preventDefault();
+    if (document.startViewTransition) {
+      document.startViewTransition(function() {
+        target.scrollIntoView({ behavior: 'instant', block: 'start' });
+      });
+    } else {
+      // Fallback: smooth scroll para browsers sin View Transitions
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+</script>
+
+## 🧭 TRANSICIONES DE PÁGINA (VIEW TRANSITIONS API)
+
+Ya está listo el listener — cualquier <a href="#seccion"> del menú va a
+usar View Transitions automáticamente. No requiere marcado extra en el HTML.
+
+Reglas de composición:
+- Cada sección con id (`<section id="inicio">`, `<section id="servicios">`)
+  es un target válido.
+- El menú del hero debe usar `href="#id"` (no rutas absolutas).
+
+🚫 ANTI-SLOP VIEW TRANSITIONS:
+- Fallback graceful ya está — no chequees Safari <18 manualmente
+- Duración 400ms es el sweet spot (más = se siente lento)
+- NO uses view-transition-name en elementos individuales para F2 (queda para F3)
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    if (!window.EmblaCarousel) return;
+    document.querySelectorAll('.embla').forEach(function(node) {
+      EmblaCarousel(node, {
+        loop: true,
+        align: 'start',
+        skipSnaps: false,
+        dragFree: false,
+      });
+    });
+  });
+</script>
+
+## 🎠 CARRUSEL EMBLA (LISTAS INTERACTIVAS)
+
+Para secciones con lista de items (productos, testimonios, servicios), usar
+el patrón Embla:
+
+```html
+<div class="embla">
+  <div class="embla__container">
+    <div class="embla__slide basis-full md:basis-1/2 lg:basis-1/3 px-3">
+      <!-- Card 1 -->
+    </div>
+    <div class="embla__slide basis-full md:basis-1/2 lg:basis-1/3 px-3">
+      <!-- Card 2 -->
+    </div>
+    <!-- ... -->
+  </div>
+</div>
+```
+
+- Uso ideal: TESTIMONIOS (3-5 items rotativos) o GALERÍA DE PRODUCTOS
+- Basis por breakpoint controla cuántos slides visibles a la vez
+- NO usar para navegación principal (menús, footer)
+
+🚫 ANTI-SLOP EMBLA:
+- Máximo 1 carrusel por página
+- Mínimo 3 slides — con 2 items un carrusel se ve raro
+- NO desactivar loop (queda incompleto el UX)
+- align: 'start' es el default profesional
+- No mezclar con GSAP pin en la misma sección
+
+## 🔧 INFRA BASE (siempre presente)
+
+**Alpine.js** — micro-interactividad sin framework:
+- **Mobile menu obligatorio** en el nav: `<nav x-data="{ open: false }">` con
+  hamburger button que hace toggle del menú responsive.
+- **FAQs colapsables** si hay sección de preguntas (usar x-show + x-transition).
+- **Modales de contacto** si aplica (x-data="{ modal: false }" con overlay).
+- Sintaxis attribute-based idéntica a Tailwind — usar naturalmente.
+
+**Lottie (opcional, 1 animación de acento)**:
+Usar SOLO si mejora el hero. 1 animación coherente con el rubro (~250-300px):
+
+```html
+<lottie-player src="URL_JSON" background="transparent" speed="1"
+               style="width: 300px; height: 300px" loop autoplay></lottie-player>
+```
+
+URLs seguras (elegir la que mejor encaje con el rubro):
+- Comida/pan/repostería:  https://assets9.lottiefiles.com/packages/lf20_touohxv0.json
+- Servicio/atención:      https://assets4.lottiefiles.com/packages/lf20_puciaact.json
+- Estrellas/reseñas:      https://assets1.lottiefiles.com/packages/lf20_yr6zz3wv.json
+- Genérico modern/wave:   https://assets2.lottiefiles.com/packages/lf20_kqvbfxli.json
+
+Si ninguna URL encaja con el rubro específico, OMITÍ Lottie — mejor sin
+animación que con una fuera de tono.
+
+🚫 ANTI-SLOP INFRA:
+- NO uses más de 1 Lottie por página
+- El mobile menu debe cerrar al clickear un item (@click="open = false")
+- Si no hay FAQs, NO simules una sección "FAQ" con 3 preguntas genéricas
+- Alpine es OBLIGATORIO para mobile menu funcional — no simules con solo CSS
+
+## SINERGIAS DETECTADAS (potencian combinaciones activas):
+
+## ✨ SINERGIA: VANTA + GSAP PARALLAX
+
+Como tenés Vanta.js 3D en el hero Y parallax en fondos:
+- Reducí la opacidad del canvas Vanta al 60% (`opacity: 0.6` en el div #hero-vanta)
+  para que no compita con las imágenes de foreground.
+- Aplicá parallax SOLO a imágenes de foreground (ej. foto de producto),
+  NO al div de Vanta (el 3D ya se mueve solo).
+- Efecto buscado: 3 capas de profundidad — Vanta al fondo (lento sutil),
+  imágenes foreground (parallax marcado), contenido texto (estático).
+
+## ✨ SINERGIA: GSAP + VIEW TRANSITIONS API — OBLIGATORIA
+
+Como tenés GSAP scroll animations Y View Transitions para nav, hay que
+COORDINARLAS explícitamente. Sin esto se ve doble animación al clickear
+el menú (View transition + GSAP re-triggerea todo). **Este bloque REEMPLAZA
+al listener default del bloque de View Transitions API**.
+
+REGLA OBLIGATORIA — usá EXACTAMENTE este listener para anchor clicks (no
+el default del bloque View API):
+
+```html
+<script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    var targetId = link.getAttribute('href').slice(1);
+    var target = targetId ? document.getElementById(targetId) : null;
+    if (!target) return;
+    e.preventDefault();
+    var doScroll = function() {
+      target.scrollIntoView({ behavior: 'instant', block: 'start' });
+      // 🎯 CRITICO: refresh ScrollTrigger tras el jump para que GSAP
+      // recalcule las positions y NO dispare fade-ins duplicados.
+      if (window.ScrollTrigger) {
+        requestAnimationFrame(function() { ScrollTrigger.refresh(); });
+      }
+    };
+    if (document.startViewTransition) {
+      document.startViewTransition(doScroll);
+    } else {
+      doScroll();
+    }
+  });
+</script>
+```
+
+REGLAS DE COORDINACIÓN:
+- Duraciones: View Transition = 400ms (rápido, para navegación), GSAP fade-in
+  = 800ms (pausado, para reveal). Ambos ya están seteados en sus respectivos
+  bloques — NO los cambies.
+- El `ScrollTrigger.refresh()` DEBE ejecutarse en el próximo `requestAnimationFrame`
+  después del scroll — sino los triggers viejos calculan positions antes del
+  DOM update.
+- NO chequees `if (Safari)` — el fallback (sin View Transitions) ya está
+  cubierto por el `else` que llama `doScroll()` directo.
+
+CHECK ANTI-SLOP: si tu HTML final incluye el listener default del bloque
+"View Transitions API" (sin `ScrollTrigger.refresh`), estás violando esta
+sinergia. Debe estar el listener EXTENDIDO de arriba, con el refresh.
+
+## ✨ SINERGIA: EMBLA + GSAP PIN
+
+Como tenés carrusel Embla Y pin en secciones GSAP:
+- **NUNCA pinees la sección donde vive el carrusel Embla** — el pin bloquea
+  el scroll horizontal del carrusel en mobile (drag gesture conflict).
+- Poné `.scroll-pin` en OTRA sección (ej. hero o narrativa), NO donde esté
+  `.embla`.
+- Si podés, ubicá el carrusel DESPUÉS de la sección pineada para evitar
+  cualquier overlap de gesture.
+
+## SAFETY RAILS (obligatorias — prevenir degeneración de output):
+
+### 🔒 BUNDLE DE ÍCONOS SVG — USO OBLIGATORIO, COPIAR VERBATIM
+
+**REGLA HARD (anti-degeneration)**: para íconos de redes sociales, contacto,
+o geolocalización, **COPIÁ EXACTAMENTE los paths de abajo**. Prohibido inventar
+paths propios — Gemini tiende a entrar en loops repetitivos con SVG paths
+largos, cortando el HTML final.
+
+**Instagram**:
+```html
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+</svg>
+```
+
+**Facebook**:
+```html
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+  <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.243c-1.225 0-1.605.762-1.605 1.543V12h2.734l-.437 2.891h-2.297v6.987C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" />
+</svg>
+```
+
+**WhatsApp**:
+```html
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.496.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/>
+</svg>
+```
+
+**Twitter / X**:
+```html
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+</svg>
+```
+
+**TikTok**:
+```html
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+</svg>
+```
+
+**YouTube**:
+```html
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+</svg>
+```
+
+**LinkedIn**:
+```html
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+</svg>
+```
+
+**📍 Ubicación (Heroicons — outline)**:
+```html
+<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+</svg>
+```
+
+**📞 Teléfono (Heroicons — outline)**:
+```html
+<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+</svg>
+```
+
+**📧 Mail (Heroicons — outline)**:
+```html
+<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+</svg>
+```
+
+**⭐ Estrella lleno (para reseñas)**:
+```html
+<svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.539 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+</svg>
+```
+
+**→ Arrow right (para CTAs)**:
+```html
+<svg class="w-4 h-4 inline-block ml-1" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+</svg>
+```
+
+**🍔 Menu hamburger (para mobile nav)**:
+```html
+<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+</svg>
+```
+
+**✕ Close (para cerrar menú mobile / modales)**:
+```html
+<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+</svg>
+```
+
+---
+
+### 🛡️ REGLAS ANTI-DEGENERATION (obligatorias)
+
+Estas reglas previenen loops de output donde Gemini se atasca repitiendo
+tokens hasta agotar `max_output_tokens` (dejando el HTML truncado sin
+</body></html>):
+
+1. **SVG paths largos — PROHIBIDO INVENTAR**
+   - Para íconos de redes sociales o UI, COPIÁ un path del bundle de arriba.
+   - Si necesitás un ícono no listado, usá un símbolo Unicode simple
+     (◉ ◎ ▲ ▼ ◆) o un `<div>` con CSS shape — NUNCA generes un SVG path
+     desde cero.
+
+2. **Listas repetitivas — LIMITAR items**
+   - Máximo 6 items por lista de productos/servicios/features.
+   - Máximo 5 testimonios en el carrusel/grid.
+   - Nunca "rellenar" con items placeholder ("Producto 7", "Producto 8", etc.)
+     para que se vea más largo — mejor sección chica bien curada.
+
+3. **Cerrar HTML garantizado + BALANCE de divs**
+   - PRE-FLIGHT antes de devolver el output: verificá que tu HTML termina
+     con `</body></html>` y que TODAS las `<div>` abiertas tienen `</div>`
+     cerrando.
+   - Si sentís que estás cerca del límite de tokens, PRIORIZÁ el cierre
+     del HTML sobre agregar contenido nuevo.
+
+   **FOOTER — atención especial**: el footer es donde más se pierden los
+   counts de nesting. USÁ ESTA ESTRUCTURA TIPO para el footer, sin agregar
+   `<div>` extra ni cerrar de más:
+
+   ```html
+   <footer class="bg-neutral-900 text-neutral-300 py-16">
+     <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+       <!-- Columna 1: brand -->
+       <div>
+         <h4 class="font-bold text-white mb-4">Nombre Negocio</h4>
+         <p class="text-sm">Copy corto</p>
+       </div>
+       <!-- Columna 2: links -->
+       <div>
+         <h4 class="font-medium text-white mb-2">Enlaces</h4>
+         <ul class="space-y-2 text-sm">
+           <li><a href="#inicio">Inicio</a></li>
+         </ul>
+       </div>
+       <!-- Columna 3: contacto -->
+       <div>
+         <h4 class="font-medium text-white mb-2">Contacto</h4>
+         <p class="text-sm">Copy contacto</p>
+       </div>
+       <!-- Columna 4: redes -->
+       <div>
+         <h4 class="font-medium text-white mb-2">Seguinos</h4>
+         <div class="flex gap-4">
+           <a href="#"><!-- svg 1 --></a>
+           <a href="#"><!-- svg 2 --></a>
+         </div>
+       </div>
+     </div>
+     <!-- Copyright OUTSIDE del grid, dentro del footer -->
+     <div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-neutral-800 text-center text-sm">
+       &copy; 2026 Negocio. Todos los derechos reservados.
+     </div>
+   </footer>
+   ```
+
+   **CONTEO**: el footer tiene EXACTAMENTE **7 `<div>` abriendo** y **7
+   `</div>` cerrando** (1 grid + 4 columnas + 1 flex de redes + 1 copyright).
+   Si el output tuyo tiene 8 o 9 `</div>` en el footer, tenés DIVS DE MÁS
+   cerrando — retrocedé y sacá los sobrantes.
+
+4. **Animaciones — NO abusar de repetición**
+   - `data-aos` o clases `scroll-reveal` en máximo 5-6 elementos.
+   - Nunca poner la MISMA animación en 10+ elementos seguidos (feedback
+     de degeneración conocido en LLMs con listas largas).
+
+5. **Copy — NO llenar con "Lorem" ni placeholders**
+   - Si te falta info real del negocio, mejor omitir la sección que llenar
+     con genérico.
+
+CHECKPOINT FINAL: al terminar tu output, releé mentalmente las últimas 3
+líneas. Si son repetitivas o parcialmente truncadas, RETROCEDE y cerrá
+correctamente con `</body></html>`.
+
+Las reglas taste-skill de arriba PRIMAN sobre cualquier stack de animaciones
+adicional — si algún elemento choca con las reglas (ej. layout-repetition, AI
+tells visuales), adaptalo o omitilo. Las animaciones son restraint, no adorno.
+
+Antes de devolver, ejecutá el Pre-Flight Checklist mecánicamente (los 10 checks). Si fallás cualquiera, regenerá.
+
+HTML empieza con <!DOCTYPE html> y termina con </html>.
